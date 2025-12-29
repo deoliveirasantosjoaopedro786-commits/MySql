@@ -1,0 +1,25 @@
+Cadastrar um professor 
+
+       --- Seu nome 
+
+ Atribuir quatro disciplina 
+
+--- Banco de dados 
+
+--- Design Digital 
+
+--- Lógica de programação
+
+​--- Português 
+
+ 
+
+Cadastrar o curso 
+
+       --- Ensino Médio
+
+  
+
+Cadastrar a turma 
+
+---1 Ano – Sistemas de Informação 
